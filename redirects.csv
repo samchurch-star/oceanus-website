@@ -1,0 +1,35 @@
+old_url,new_url,status,note
+/services4992444e/Sump Pumps,/services/sump-pumps,301,Old Duda dynamic-page path (still linked from live /services and homepage FAQ)
+/services4992444e/Hydro-Jetting & Drain Cleaning,/services/drains,301,Old Duda dynamic-page path (still linked from live /services and homepage FAQ)
+/services4992444e/Sewer Excavation & Repair,/services/sewer,301,Old Duda dynamic-page path (still linked from live /services and homepage FAQ)
+/services4992444e/Water Heater Install/Repair,/services/water-heaters,301,Old Duda dynamic-page path (still linked from live /services and homepage FAQ)
+/services4992444e/Commercial Backflow Testing,/services/backflow-testing,301,Old Duda dynamic-page path (still linked from live /services and homepage FAQ)
+/services4992444e/Water Line Repair,/services/water-line-repair,301,Old Duda dynamic-page path (still linked from live /services and homepage FAQ)
+/services4992444e/Garbage Disposal Repair & Installation,/services/garbage-disposal-repair,301,Old Duda dynamic-page path (still linked from live /services and homepage FAQ)
+/services4992444e/Faucet Repair & Installation,/services/faucet-repair,301,Old Duda dynamic-page path (still linked from live /services and homepage FAQ)
+/services4992444e/Commercial Plumbing,/services/commercial-plumbing,301,Old Duda dynamic-page path (still linked from live /services and homepage FAQ)
+/services/Sump Pumps,/services/sump-pumps,301,Old service name with spaces
+/services/Hydro-Jetting & Drain Cleaning,/services/drains,301,Old service name with spaces
+/services/Sewer Excavation & Repair,/services/sewer,301,Old service name with spaces
+/services/Water Heater Install/Repair,/services/water-heaters,301,Old service name with spaces
+/services/Commercial Backflow Testing,/services/backflow-testing,301,Old service name with spaces
+/services/Water Line Repair,/services/water-line-repair,301,Old service name with spaces
+/services/Garbage Disposal Repair & Installation,/services/garbage-disposal-repair,301,Old service name with spaces
+/services/Faucet Repair & Installation,/services/faucet-repair,301,Old service name with spaces
+/services/Commercial Plumbing,/services/commercial-plumbing,301,Old service name with spaces
+/services/sump-pump-repair,/services/sump-pumps/sump-pump-repair,301,Live URL in current sitemap; single intent -> matching subpage
+/services/water-heater-repair,/services/water-heaters/water-heater-repair,301,Live URL in current sitemap; slug intent = repair
+/services/sewer-repair,/services/sewer/sewer-line-repair,301,Live URL in current sitemap; slug intent = repair
+/services/hydrojetting-drain-cleaning,/services/drains,301,Live URL in current sitemap; covers both drain cleaning + hydro-jetting -> hub
+/sump-pump-installation-medina-ohio,/services/sump-pumps/sump-pump-installation,301,Legacy URL (404 on live today)
+/water-heater-installationrepair-medina-ohio,/services/water-heaters,301,Legacy URL; install+repair combined -> hub
+/water-heater-repair-upgrades-in-northeast-ohio,/services/water-heaters,301,CHECK: this is a LIVE blog post (Oct 9 2026) in the current sitemap; redirecting removes it
+/sewer-excavation-repair-medina-ohio,/services/sewer,301,Legacy URL; excavation+repair combined -> hub
+/hydro-jettingdrain-cleaning-medina-ohio,/services/drains,301,Legacy URL; hydro-jetting+drain cleaning combined -> hub
+/service-areas/Medina,/service-areas/medina,301,Live URL in current sitemap; lowercase
+/service-areas/Brunswick,/service-areas/brunswick,301,Live URL in current sitemap; lowercase
+/service-areas/Wadsworth,/service-areas/wadsworth,301,Live URL in current sitemap; lowercase
+/service-areas/Strongsville,/service-areas/strongsville,301,Live URL in current sitemap; lowercase
+/service-areas/Hinckley,/service-areas/hinckley,301,Live URL in current sitemap; lowercase
+/services4992444e,/services,301,Old Duda collection root
+/services4992444e/*,/services,301,Catch-all for any other old Duda dynamic service page (must stay last)
