@@ -919,3 +919,21 @@ section.dark .rv-sources svg { background: var(--aqua); color: var(--navy); }
 .cta-btns .btn { width: 100%; justify-content: center; padding: .95em 1.2em; font-size: 1rem; border-width: 1.5px; }
 .btn-email .ico svg, .btn-email svg { width: 18px; height: 18px; }
 @media (max-width: 420px) { .cta-btns { grid-template-columns: 1fr; } }
+
+/* ================================================================ Round 13 */
+/* Financing heading: always two lines */
+#wt-h .line { display: block; }
+/* Homepage hero: brighter primary button */
+.hero-home .btn-primary { background: var(--aqua); color: var(--navy); }
+.hero-home .btn-primary:hover { background: #fff; color: var(--navy); }
+/* Mobile hero: drop the redundant kicker; Google icon + stars on top, rating text centred below */
+@media (max-width: 760px) {
+  .hero-home .hero-kicker { display: none; }
+  .hero-home .rating { display: grid; grid-template-columns: auto auto; justify-content: center; align-items: center; column-gap: 8px; row-gap: 6px; margin: 0 auto 18px; text-align: center; }
+  .hero-home .rating .rating-txt { grid-column: 1 / -1; }
+  .hero-home .wrap { padding-top: 56px; }
+}
+@media (max-width: 760px) {
+  .hero-home .rating { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 8px; }
+  .hero-home .rating .rating-txt { flex-basis: 100%; }
+}

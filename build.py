@@ -592,7 +592,7 @@ def service_page(p):
 <h1>{e(p['h1'])}</h1>
 <p class="lead">{e(p['lead'])}</p>
 <div class="hero-actions">{call_btn()}<a class="btn btn-ghost" href="#schedule">Schedule A Service</a></div>
-<a class="rating" href="{BIZ['google_reviews_url']}" rel="noopener" target="_blank"><span class="stars">★★★★★</span>{BIZ['rating']} stars · {BIZ['reviews']} Google reviews</a>
+<a class="rating" href="{BIZ['google_reviews_url']}" rel="noopener" target="_blank"><span class="stars">★★★★★</span><span class="rating-txt">{BIZ['rating']} stars · {BIZ['reviews']} Google reviews</span></a>
 {hub_note}
 </div></div></section>
 {trust_strip()}""")
@@ -679,7 +679,7 @@ def build_home():
 <section class="hero hero-home">
 <video class="hero-video" muted loop playsinline preload="none" poster="/assets/img/brand/hero-poster.jpg" data-src="/assets/video/hero.mp4" aria-hidden="true"></video>
 <div class="wrap">
-<a class="rating" href="{BIZ['google_reviews_url']}" rel="noopener" target="_blank"><span class="stars">★★★★★</span>{BIZ['rating']} Stars on {BIZ['reviews']} Google Reviews</a>
+<a class="rating" href="{BIZ['google_reviews_url']}" rel="noopener" target="_blank"><span class="stars">★★★★★</span><span class="rating-txt">{BIZ['rating']} Stars on {BIZ['reviews']} Google Reviews</span></a>
 <p class="hero-kicker">5-Star Affordable Plumbing in Northeast Ohio</p>
 <h1>Trusted Plumbers for Homes &amp; Businesses Across Medina County</h1>
 <div class="hero-actions"><a class="btn btn-primary" href="#schedule">Schedule A Service</a>{call_btn(BIZ['phone'], cls='btn btn-ghost')}</div>
@@ -1605,7 +1605,7 @@ def build_city(city):
 <h1>Plumber in {e(city)}, OH</h1>
 <p class="lead">Fast, honest, high-powered plumbing for {e(city)} homes and businesses — from water heater installs and sump pumps to hydrojetting and complex sewer excavations. Locally owned and backed by {BIZ['reviews']} five-star Google reviews.</p>
 <div class="hero-actions">{call_btn()}<a class="btn btn-ghost" href="#schedule">Schedule A Service</a></div>
-<a class="rating" href="{BIZ['google_reviews_url']}" rel="noopener" target="_blank"><span class="stars">★★★★★</span>{BIZ['rating']} stars · {BIZ['reviews']} Google reviews</a>
+<a class="rating" href="{BIZ['google_reviews_url']}" rel="noopener" target="_blank"><span class="stars">★★★★★</span><span class="rating-txt">{BIZ['rating']} stars · {BIZ['reviews']} Google reviews</span></a>
 </div></div></section>
 {trust_strip()}
 <div class="wrap"><p class="todo"><strong>TODO (owner):</strong> {e(CITY_TODO.format(city=city))}</p></div>
@@ -1932,7 +1932,7 @@ def build_financing():
 </dialog>
 <section class="wisetack-band" id="financing" aria-labelledby="wt-h"><div class="wrap">
 <div class="wt-copy">
-<h2 id="wt-h">Flexible Financing: <span>Start Now, Pay Later</span></h2>
+<h2 id="wt-h"><span class="line">Flexible Financing</span> <span class="line">Start Now, Pay Later</span></h2>
 <p>We have partnered with <strong>Wisetack</strong> to offer seamless, stress-free payment plans for your major plumbing projects.</p>
 <p><strong>Our flexible payment options include:</strong></p>
 <ul class="wt-list">{fl}</ul>
