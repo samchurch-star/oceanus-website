@@ -2224,6 +2224,35 @@ def build_redirects():
         # Case-sensitive on purpose: /service-areas/Medina -> /service-areas/medina would loop with NC.
         ht.append(f'RewriteRule "{pat}" "{r["new_url"]}" [R=301,L]')
     (OUT / ".htaccess").write_text("\n".join(ht) + "\n")
+    build_vercel_json(rows)
+
+def build_vercel_json(rows):
+    """Vercel ignores _redirects and .htaccess, so write vercel.json (repo root) from redirects.csv.
+    Vercel `source` uses path-to-regexp and is case-sensitive by default (so /service-areas/Medina
+    -> /service-areas/medina cannot loop). Spaces and '&' are matched raw or %-encoded."""
+    def src(p):
+        out = ""
+        for ch in p:
+            if ch == " ": out += "(%20| )"
+            elif ch == "&": out += "(&|%26)"
+            elif ch in "()[]{}?+:*\\": out += "\\" + ch
+            else: out += ch
+        return out
+    redirects = []
+    for r in rows:
+        old = r["old_url"]
+        source = src(old[:-2]) + "/:path*" if old.endswith("/*") else src(old)
+        redirects.append({"source": source, "destination": r["new_url"], "permanent": True})
+    cfg = {
+        "$schema": "https://openapi.vercel.sh/vercel.json",
+        "framework": None,
+        "buildCommand": "",
+        "installCommand": "",
+        "outputDirectory": "public",
+        "trailingSlash": False,
+        "redirects": redirects,
+    }
+    (ROOT / "vercel.json").write_text(json.dumps(cfg, indent=2) + "\n", encoding="utf-8")
 
 def main():
     if OUT.exists():

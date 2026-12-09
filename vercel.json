@@ -1,0 +1,180 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": "public",
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/services4992444e/Sump(%20| )Pumps",
+      "destination": "/services/sump-pumps",
+      "permanent": true
+    },
+    {
+      "source": "/services4992444e/Hydro-Jetting(%20| )(&|%26)(%20| )Drain(%20| )Cleaning",
+      "destination": "/services/drains",
+      "permanent": true
+    },
+    {
+      "source": "/services4992444e/Sewer(%20| )Excavation(%20| )(&|%26)(%20| )Repair",
+      "destination": "/services/sewer",
+      "permanent": true
+    },
+    {
+      "source": "/services4992444e/Water(%20| )Heater(%20| )Install/Repair",
+      "destination": "/services/water-heaters",
+      "permanent": true
+    },
+    {
+      "source": "/services4992444e/Commercial(%20| )Backflow(%20| )Testing",
+      "destination": "/services/backflow-testing",
+      "permanent": true
+    },
+    {
+      "source": "/services4992444e/Water(%20| )Line(%20| )Repair",
+      "destination": "/services/water-line-repair",
+      "permanent": true
+    },
+    {
+      "source": "/services4992444e/Garbage(%20| )Disposal(%20| )Repair(%20| )(&|%26)(%20| )Installation",
+      "destination": "/services/garbage-disposal-repair",
+      "permanent": true
+    },
+    {
+      "source": "/services4992444e/Faucet(%20| )Repair(%20| )(&|%26)(%20| )Installation",
+      "destination": "/services/faucet-repair",
+      "permanent": true
+    },
+    {
+      "source": "/services4992444e/Commercial(%20| )Plumbing",
+      "destination": "/services/commercial-plumbing",
+      "permanent": true
+    },
+    {
+      "source": "/services/Sump(%20| )Pumps",
+      "destination": "/services/sump-pumps",
+      "permanent": true
+    },
+    {
+      "source": "/services/Hydro-Jetting(%20| )(&|%26)(%20| )Drain(%20| )Cleaning",
+      "destination": "/services/drains",
+      "permanent": true
+    },
+    {
+      "source": "/services/Sewer(%20| )Excavation(%20| )(&|%26)(%20| )Repair",
+      "destination": "/services/sewer",
+      "permanent": true
+    },
+    {
+      "source": "/services/Water(%20| )Heater(%20| )Install/Repair",
+      "destination": "/services/water-heaters",
+      "permanent": true
+    },
+    {
+      "source": "/services/Commercial(%20| )Backflow(%20| )Testing",
+      "destination": "/services/backflow-testing",
+      "permanent": true
+    },
+    {
+      "source": "/services/Water(%20| )Line(%20| )Repair",
+      "destination": "/services/water-line-repair",
+      "permanent": true
+    },
+    {
+      "source": "/services/Garbage(%20| )Disposal(%20| )Repair(%20| )(&|%26)(%20| )Installation",
+      "destination": "/services/garbage-disposal-repair",
+      "permanent": true
+    },
+    {
+      "source": "/services/Faucet(%20| )Repair(%20| )(&|%26)(%20| )Installation",
+      "destination": "/services/faucet-repair",
+      "permanent": true
+    },
+    {
+      "source": "/services/Commercial(%20| )Plumbing",
+      "destination": "/services/commercial-plumbing",
+      "permanent": true
+    },
+    {
+      "source": "/services/sump-pump-repair",
+      "destination": "/services/sump-pumps/sump-pump-repair",
+      "permanent": true
+    },
+    {
+      "source": "/services/water-heater-repair",
+      "destination": "/services/water-heaters/water-heater-repair",
+      "permanent": true
+    },
+    {
+      "source": "/services/sewer-repair",
+      "destination": "/services/sewer/sewer-line-repair",
+      "permanent": true
+    },
+    {
+      "source": "/services/hydrojetting-drain-cleaning",
+      "destination": "/services/drains",
+      "permanent": true
+    },
+    {
+      "source": "/sump-pump-installation-medina-ohio",
+      "destination": "/services/sump-pumps/sump-pump-installation",
+      "permanent": true
+    },
+    {
+      "source": "/water-heater-installationrepair-medina-ohio",
+      "destination": "/services/water-heaters",
+      "permanent": true
+    },
+    {
+      "source": "/water-heater-repair-upgrades-in-northeast-ohio",
+      "destination": "/services/water-heaters",
+      "permanent": true
+    },
+    {
+      "source": "/sewer-excavation-repair-medina-ohio",
+      "destination": "/services/sewer",
+      "permanent": true
+    },
+    {
+      "source": "/hydro-jettingdrain-cleaning-medina-ohio",
+      "destination": "/services/drains",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/Medina",
+      "destination": "/service-areas/medina",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/Brunswick",
+      "destination": "/service-areas/brunswick",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/Wadsworth",
+      "destination": "/service-areas/wadsworth",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/Strongsville",
+      "destination": "/service-areas/strongsville",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/Hinckley",
+      "destination": "/service-areas/hinckley",
+      "permanent": true
+    },
+    {
+      "source": "/services4992444e",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/services4992444e/:path*",
+      "destination": "/services",
+      "permanent": true
+    }
+  ]
+}

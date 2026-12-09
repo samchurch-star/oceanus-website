@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300">
+<defs>
+  <g id="sc">
+    <circle r="39" fill="#022e6f"/>
+    <circle r="31" fill="none" stroke="#a6d0ec" stroke-width="3.2"/>
+    <circle r="23" fill="none" stroke="#1687bf" stroke-width="3.2"/>
+    <circle r="15" fill="none" stroke="#b1e9e8" stroke-width="3.2"/>
+    <circle r="7" fill="#fff"/>
+  </g>
+  <pattern id="sei" width="80" height="40" patternUnits="userSpaceOnUse" y="236">
+    <use href="#sc" x="0" y="0"/><use href="#sc" x="80" y="0"/>
+    <use href="#sc" x="40" y="20"/>
+    <use href="#sc" x="0" y="40"/><use href="#sc" x="80" y="40"/>
+    <use href="#sc" x="40" y="60"/>
+  </pattern>
+  <path id="crest" d="M0 210 C70 208 120 190 165 152 C205 118 228 66 284 46 C336 28 384 46 398 86 C408 116 390 140 364 138 C342 136 334 116 346 102 C322 100 308 124 318 150 C332 186 392 200 450 206 C500 211 540 212 560 212 V300 H0Z"/>
+  <g id="big">
+    <use href="#crest" fill="#022e6f"/>
+    <use href="#crest" fill="#0765b3" transform="translate(9 9)"/>
+    <use href="#crest" fill="#1687bf" transform="translate(18 18)"/>
+    <use href="#crest" fill="#a6d0ec" transform="translate(27 27)"/>
+    <use href="#crest" fill="#fff" transform="translate(36 36)"/>
+    <use href="#crest" fill="#0765b3" transform="translate(45 45)"/>
+  </g>
+  <g id="small">
+    <use href="#crest" fill="#1687bf"/>
+    <use href="#crest" fill="#d6eaf8" transform="translate(10 10)"/>
+    <use href="#crest" fill="#a6d0ec" transform="translate(20 20)"/>
+  </g>
+</defs>
+<g transform="translate(-230 92) scale(.72 .62)"><use href="#small"/></g>
+<g transform="translate(330 92) scale(.72 .62)"><use href="#small"/></g>
+<g transform="translate(-560 0) scale(1 1.05)"><use href="#big"/></g><g transform="scale(1 1.05)"><use href="#big"/></g>
+<g fill="#fff" opacity=".9"><circle cx="432" cy="58" r="4"/><circle cx="450" cy="44" r="3"/><circle cx="420" cy="36" r="2.5"/><circle cx="468" cy="66" r="2.5"/></g>
+<rect x="0" y="236" width="560" height="64" fill="url(#sei)"/>
+</svg>

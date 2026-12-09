@@ -1,0 +1,40 @@
+# Generated from redirects.csv by build.py — do not edit by hand
+# Force HTTPS + www (Netlify: also enable 'Force HTTPS' in domain settings)
+http://oceanusohio.com/*      https://www.oceanusohio.com/:splat 301!
+http://www.oceanusohio.com/*  https://www.oceanusohio.com/:splat 301!
+https://oceanusohio.com/*     https://www.oceanusohio.com/:splat 301!
+
+/services4992444e/Sump%20Pumps  /services/sump-pumps  301
+/services4992444e/Hydro-Jetting%20&%20Drain%20Cleaning  /services/drains  301
+/services4992444e/Sewer%20Excavation%20&%20Repair  /services/sewer  301
+/services4992444e/Water%20Heater%20Install/Repair  /services/water-heaters  301
+/services4992444e/Commercial%20Backflow%20Testing  /services/backflow-testing  301
+/services4992444e/Water%20Line%20Repair  /services/water-line-repair  301
+/services4992444e/Garbage%20Disposal%20Repair%20&%20Installation  /services/garbage-disposal-repair  301
+/services4992444e/Faucet%20Repair%20&%20Installation  /services/faucet-repair  301
+/services4992444e/Commercial%20Plumbing  /services/commercial-plumbing  301
+/services/Sump%20Pumps  /services/sump-pumps  301
+/services/Hydro-Jetting%20&%20Drain%20Cleaning  /services/drains  301
+/services/Sewer%20Excavation%20&%20Repair  /services/sewer  301
+/services/Water%20Heater%20Install/Repair  /services/water-heaters  301
+/services/Commercial%20Backflow%20Testing  /services/backflow-testing  301
+/services/Water%20Line%20Repair  /services/water-line-repair  301
+/services/Garbage%20Disposal%20Repair%20&%20Installation  /services/garbage-disposal-repair  301
+/services/Faucet%20Repair%20&%20Installation  /services/faucet-repair  301
+/services/Commercial%20Plumbing  /services/commercial-plumbing  301
+/services/sump-pump-repair  /services/sump-pumps/sump-pump-repair  301
+/services/water-heater-repair  /services/water-heaters/water-heater-repair  301
+/services/sewer-repair  /services/sewer/sewer-line-repair  301
+/services/hydrojetting-drain-cleaning  /services/drains  301
+/sump-pump-installation-medina-ohio  /services/sump-pumps/sump-pump-installation  301
+/water-heater-installationrepair-medina-ohio  /services/water-heaters  301
+/water-heater-repair-upgrades-in-northeast-ohio  /services/water-heaters  301
+/sewer-excavation-repair-medina-ohio  /services/sewer  301
+/hydro-jettingdrain-cleaning-medina-ohio  /services/drains  301
+/service-areas/Medina  /service-areas/medina  301
+/service-areas/Brunswick  /service-areas/brunswick  301
+/service-areas/Wadsworth  /service-areas/wadsworth  301
+/service-areas/Strongsville  /service-areas/strongsville  301
+/service-areas/Hinckley  /service-areas/hinckley  301
+/services4992444e  /services  301
+/services4992444e/*  /services  301
